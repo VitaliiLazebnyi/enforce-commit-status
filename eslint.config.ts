@@ -207,10 +207,10 @@ export default defineConfig(
   },
   {
     /*
-     * Version 65.8.0 of eslint-plugin-jsdoc resolves the package of every `@import` through its root export
-     * and throws on `@stryker-mutator/api`, which exports only subpaths (`./core`, ...), so the
-     * rule crashes on the one `@import` of the Stryker configuration. Remove this block once a
-     * release of the plugin resolves subpath-only packages.
+     * Version 65.8.0 of eslint-plugin-jsdoc resolves the package of every `@import` through its
+     * root export and throws on `@stryker-mutator/api`, which exports only subpaths (`./core`,
+     * ...), so the rule crashes on the one `@import` of the Stryker configuration. Remove this
+     * block once a release of the plugin resolves subpath-only packages.
      */
     files: ['stryker.config.mjs'],
     rules: { 'jsdoc/imports-as-dependencies': 'off' }
